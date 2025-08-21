@@ -1,0 +1,13 @@
+class Student{
+    int mark=0;
+}
+
+class Main{
+public static void main(String args[]){
+    Student st1=new Student();
+    Student st2=new Student();
+    st1.mark=100;a
+    st1.mark=200;//recently updated or last updated value will be assigned to at1.mark
+    System.out.println(st1.mark);
+}
+}
